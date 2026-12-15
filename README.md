@@ -1,11 +1,11 @@
-# Programing-Note
+# Programming-Note
 개요
 ---------
 1. 어떤 내용이 적혀있는 곳인가?
 2. 각 파일에 대한 간단한 설명
 
 ## 1. 어떤 내용이 적혀있는 곳인가?
-프로그래밍을 하면서 새롭게 알게된 내용이나, 프로그래밍 팁들(Programing Tips)을 적어두는 곳입니다.
+프로그래밍을 하면서 새롭게 알게된 내용이나, 프로그래밍 팁들(Programming Tips)을 적어두는 곳입니다.
 
 ## 2. 각 파일에 대한 간단한 설명
  - Pyinstaller manual With Pyqt5</br>
